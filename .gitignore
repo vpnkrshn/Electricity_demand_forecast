@@ -1,0 +1,22 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data and database(re-downloadable, never commit)
+data/raw/*
+data/processed/*
+*.duckdb
+*.duckdb.wal
+
+# Secrets
+.env
+
+# Postgres
+.env
+*.dump
+*.backup
+*.pgpass
+pgdata/

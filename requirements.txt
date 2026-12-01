@@ -1,0 +1,9 @@
+duckdb
+pandas
+numpy
+seaborn
+matplotlib
+jupyter
+python-dotenv
+psycopg2
+scikit-learn
